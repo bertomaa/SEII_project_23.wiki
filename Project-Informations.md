@@ -16,3 +16,4 @@ Easy Movies
 ### Repository:
 https://github.com/bertomaa/SEII_project_23
 
+### [Backlog spreadsheed](https://docs.google.com/spreadsheets/d/144XcKJtVAqimjfUAFEYvb-b-hZcHryZa6040GKYGK9s/edit?usp=sharing)
