@@ -15,6 +15,8 @@ Easy Movies
 
 ### [Repository](https://github.com/bertomaa/SEII_project_23)
 
+### [Documentazione API](https://app.swaggerhub.com/apis-docs/N-a-s-t-a/EasymoviesAPI/1.0#/)
+
 ### [Heroku](https://se2-server.herokuapp.com/api/v1/)
 
 ### [Backlog spreadsheed](https://docs.google.com/spreadsheets/d/144XcKJtVAqimjfUAFEYvb-b-hZcHryZa6040GKYGK9s/edit?usp=sharing)
