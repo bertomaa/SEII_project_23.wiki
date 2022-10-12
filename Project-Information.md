@@ -11,7 +11,7 @@ Easy Movies
 * Paolo Barzon &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;203004&nbsp;&nbsp;[Github](https://github.com/paolobarzon2)  
 
 ### Idea:
- Creare una piattaforma che contenga una raccolta completa di film, con parecchie informazioni sugli stessi. La piattaforma permette di visualizzare trailer, recensioni e scheda del film a tutti gli utenti. Permette a utenti registrati di scrivere e recensioni e creare playlist personalizzate di film.
+We want to create an online platform containing a full collection of movies, enriched with data such as release date, rating and trailer. This system lets registered user leave reviews and creating playlist of the movies they like.
 
 ### [Repository](https://github.com/bertomaa/SEII_project_23)
 
